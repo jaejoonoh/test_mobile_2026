@@ -15,5 +15,6 @@ export type Routes = {
   PlottingPoint: undefined;
   PlottingOverlays: undefined;
   WeatherAroundMe: undefined;
+  WeatherAtLocation: undefined;
   CollectingTextInput: undefined;
 };
