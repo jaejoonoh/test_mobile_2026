@@ -12,6 +12,7 @@ import WhatsAroundMe from './GeoLocation/WhatsAroundMe';
 import PlottingPoint from './GeoLocation/PlottingPoint';
 import PlottingOverlays from './GeoLocation/PlottingOverlays';
 import WeatherAroundMe from './GeoLocation/WeatherAroundMe';
+import WeatherAtLocation from './GeoLocation/WeatherAtLocation';
 import CollectingTextInput from './CollectingTextInput';
 import { Button, Platform } from 'react-native';
 import { createBottomTabNavigator } from '@react-navigation/bottom-tabs';
@@ -56,6 +57,7 @@ export default function App() {
           <Drawer.Screen name="PlottingPoint" component={PlottingPoint} />
           <Drawer.Screen name="PlottingOverlays" component={PlottingOverlays} />
           <Drawer.Screen name="WeatherAroundMe" component={WeatherAroundMe} />
+          <Drawer.Screen name="WeatherAtLocation" component={WeatherAtLocation} />
           <Drawer.Screen name="CollectingTextInput" component={CollectingTextInput} />
           <Drawer.Screen name="SelectingOptions" component={SelectingOptions} />
           <Drawer.Screen name="TogglingOnAndOff" component={TogglingOnAndOff} />
